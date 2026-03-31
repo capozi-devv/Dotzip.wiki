@@ -1,7 +1,7 @@
 # Welcome to the Dotzip wiki
 
 This page contains installation Instructions for mod developers, and all other pages can be quickly navigated to via this list:
-> Registrar 
+> [Registrar](https://github.com/capozi-devv/Dotzip/wiki/Registrar)
 
 > Datagen Utilities:
 
