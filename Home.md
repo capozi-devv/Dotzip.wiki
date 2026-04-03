@@ -13,7 +13,7 @@ This page contains installation Instructions for mod developers, and all other p
 
 *   Recipes
 
-> Expanded Jigsaw Structure
+> [Expanded Jigsaw Structure](https://github.com/capozi-devv/Dotzip/wiki/Expanded-Jigsaw)
 
 > Utils:
 
