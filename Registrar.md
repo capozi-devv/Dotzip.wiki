@@ -34,3 +34,9 @@ public class Mod implements ModInitializer {
     }
 }
 ```
+
+Additionally, Registrar can be single call instantiated through the `of()` method. This will cause all objects passed into the `of()` method to be registered immediately and allows the Registrar instance to be final
+
+```java
+public static final Registrar<Item> itemRegistries = Registrar.of(Main.MOD_ID, Registries.ITEM, new String[] {...}, new Item[] {...});
+```
