@@ -37,11 +37,11 @@ Make sure to replace the x's and y's with the proper versions with
 x being the numbered version, and y being the game version
 
 ## Buildscript
-In your `repositiories` block within `build.gradle` add the 
+In your `repositories` block within `build.gradle` add the 
 dependency for the modrinth maven
 
 ```groovy
-repositiories {
+repositories {
       maven {
         name "Modrinth"
         url "https://api.modrinth.com/maven"
